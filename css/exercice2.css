@@ -1,0 +1,35 @@
+#resultat{
+            font-weight: bold;
+        }
+        button{
+            border-radius: 20px;
+            border: 1px solid rgb(158, 147, 147);
+            height: 30px;
+            width: 100px;   
+            box-shadow: 0 0 10px rgba(185, 8, 8, 0.573);
+        }
+        button:hover{
+            cursor: pointer;
+            background-color:rgb(236, 141, 117);
+
+        }
+        input{
+            border-radius: 20px;
+            border: 0.5px solid rgb(100, 92, 92);
+            outline: none;
+            transition: all 0.3s ease;
+            font-size: 16px;
+            height: 20px;
+            padding: 5px;
+        }
+        input:focus{
+            border-color: rgb(8, 2, 15);
+            box-shadow: 0 0 8px rgba(1, 14, 23, 0.573);
+            background-color: rgb(236, 192, 181);
+
+        }
+        
+        p{
+            margin-top: 10px;
+            font-weight: bold;
+        }

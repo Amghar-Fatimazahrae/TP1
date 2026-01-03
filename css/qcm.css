@@ -1,0 +1,67 @@
+body{
+    background: url('qcm.jpg') no-repeat center center / cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height : 100vh;
+}
+.qcm {
+    padding-left: 150px;
+    margin-top:0%
+
+}
+.buttons {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+.buttons button{
+    margin-left: 20px;
+    border-radius: 20px;
+    border: 2px solid black;
+    height: 50px;
+    width: 100px;    
+}
+.buttons button:hover{
+    cursor: pointer;
+    background-color: rgba(151, 56, 180, 0.5);
+    color: black;
+}
+.q1 {
+    border: 2px solid black;
+    margin-top: 20px;
+}
+.q1 p {
+    margin: 10px;
+}
+.q2 {
+     border: 2px solid black;
+     margin-top: 20px;
+}
+.q2 p {
+    margin: 10px;
+}
+.q3 {
+     border: 2px solid black;
+     margin-top: 20px;
+}
+.q3 p {
+    margin: 10px;
+}
+.q4 {
+     border: 2px solid black;
+     margin-top: 20px;
+}
+.q4 p {
+    margin: 10px;
+}
+.q5 {
+     border: 2px solid black;
+     margin-top: 20px;
+}
+.q5 p {
+    margin: 10px;
+}

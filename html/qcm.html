@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/qcm.css">
+</head>
+<body>
+    <form id="qcm">
+        <h1 class="qcm"><b> QCM : </b></h1>
+        <div class="q1">
+            <p><b> 1- Quelle est  la capitalle de Maroc ? </b></p>
+            <input type="radio" name="q1" value="Rabat" >Rabat<br/>
+            <input type="radio" name="q1" value="Casa_Blanca"> Casa blanca <br/>
+            <input type="radio" name="q1" value="fes"> fes<br/>
+        </div>
+
+        <div class="q2">
+            <p><b> 2- Quelle la date de celebrtion de la marche verte</b></p>
+            <input type="radio" name="q2" value="1974" >1974<br/>
+            <input type="radio" name="q2" value="1975"> 1975 <br/>
+            <input type="radio" name="q2" value="1976"> 1976<br/>
+        </div>
+
+         <div class="q3">
+            <p><b> 3- Qu'ils sont les longuages de programmation ? </b></p>
+            <input type="checkbox" name="q3" value="Java" >Java<br/>
+            <input type="checkbox" name="q3" value="python"> python <br/>
+            <input type="checkbox" name="q3" value="html"> html<br/>
+        </div>
+
+        <div class="q4">
+            <p> <b>4- Lesquels de ces balises sont utilisees pour cree une liste ?</b></p>
+            <input type="checkbox" name="q4" value="ul" >ul<br/>
+            <input type="checkbox" name="q4" value="li"> li <br/>
+            <input type="checkbox" name="q4" value="br"> br<br/>
+            <input type="checkbox" name="q4" value="ol"> ol<br/>          
+
+        </div>
+
+        <div class ="q5">
+            <p><b> 5- Quels sont les peripherique d'entree ?</b></p>
+            <input type="checkbox" name="q5" value="clavier" >clavier<br/>
+            <input type="checkbox" name="q5" value="ecran"> ecran<br/>
+             <input type="checkbox" name="q5" value="souris"> souris <br/>
+        </div>
+
+        <div class ="buttons">
+            <button type="reset" onclick="initialiser()"> Initialiser</button><br/>
+            <button type="button" onclick="corriger()"> voir le Corriger</button><br/>
+            <button type="button" onclick="resultat()">voir Resultat</button><br/>
+        </div>
+    </form>
+    <script src="../js/qcm.js"></script>
+    
+</body>
+</html>
